@@ -42,7 +42,7 @@ Because structured logs are a form of application output, careful design is crit
 
 | Category | Reason |
 |:---|:---|
-| **Sensitive Data** | Never log passwords, security tokens, API keys, cryptographic materials, or unmasked PII. Logs may leak and must be safe to expose. |
+| **Sensitive Data** | Never log passwords, security tokens, API keys, cryptographic materials, or unmasked personal information. Logs may leak and must be safe to expose. |
 | **Routine Success Paths ("Happy Paths")** | Successful operations should not be logged just for their success. Good unit tests should already validate expected behavior. Logging every successful cache read or user validation unnecessarily bloats the signal. |
 | **Large Payloads** | Avoid logging entire request or response bodies. Log only metadata, such as content size, content type, or critical fields. |
 | **Redundant Information** | Repeating identical context in every log line leads to inefficiency and noise. Use log enrichment mechanisms to attach context automatically. |
